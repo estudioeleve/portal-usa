@@ -7,3 +7,4 @@
 2026-11-26T14:21Z ERRO META ao publicar 2026-11-26-1430-advogada-ice-estrategia: ERRO DA META: {"error":{"message":"Fatal","code":-1,"type":"OAuthException","error_subcode":2207032,"is_transient":false,"error_user_msg":"Falha ao criar imagem. Tente recriar a mídia","error_user_tit
 2026-11-26T14:22Z ERRO META ao publicar 2026-11-26-1440-revere-golpe-idoso: ","code":4,"type":"OAuthException","error_subcode":2207051,"is_transient":false,"error_user_msg":"Restringimos determinadas atividades para proteger nossa comunidade. Diga-nos se você acha que cometem
 2026-11-26T14:30Z CORREÇÃO: o erro 'Application request limit reached' de 14:2x era falso; o post da tempestade saiu (media 18119796230124003). Trava anti-duplicado adicionada no publicar_meta.py
+2026-11-28T21:20Z CORREÇÃO: legenda do post do asilo (DgTMv1fmOvx) saiu com telefone da EOIR errado (1-880); corrigido em comentário fixo (1-800-898-7180).
