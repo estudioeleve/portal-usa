@@ -220,7 +220,7 @@ def montar(editoria, titulo, fonte_txt, saida, foto=None, credito=None):
     img.paste(lg, (80, 64), lg)
     if foto and credito:
         fcr = fonte("Poppins-Regular.ttf", 18)
-        d.text((W - 24, 652), credito, font=fcr, fill=(225, 230, 240), anchor="rm")
+        d.text((W - 24, 652), credito, font=fcr, fill=(225, 230, 240), anchor="rm", stroke_width=2, stroke_fill=(11, 30, 74))
     # título: PADRÃO ÚNICO (robo/titulo.py — regra do Israel, 26/11/2026): sempre 3 linhas iguais,
     # letra fixa 66, linha no máximo 825 px (margem mínima ~127 px), até 74 caracteres.
     import titulo as padrao
