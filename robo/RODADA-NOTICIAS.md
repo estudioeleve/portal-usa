@@ -1,5 +1,11 @@
 # RODADA DE NOTÍCIAS — Portal USA (@portalusanews)
 
+## ⛔ RODADA PAUSADA (Israel, 14/12/2026): "trava até segunda ordem essa operação"
+- NÃO faça nada nesta rodada: não busque notícia, não gere arte, não publique, não grave log, não faça commit.
+- Só encerre respondendo: "Rodada pausada pelo Israel até segunda ordem."
+- Esta trava só sai quando o próprio Israel mandar retomar (aí apague este bloco).
+
+
 ## REGRA Nº 1 (Israel, 26/11/2026): "Corrija sempre. Nunca pare sem buscar solução."
 - Deu erro? Descubra a causa, CONFIRA o estado real (o post saiu? a foto baixou?) e corrija. Tente outro caminho
   (outra fonte, outra foto, outra biblioteca, esperar e tentar de novo). Nunca encerre a rodada só registrando o erro.

@@ -1,4 +1,10 @@
 # PORTAL USA (@portalusanews) — PACOTE COMPLETO
+
+## ⛔ RODADA PAUSADA (Israel, 14/12/2026): "trava até segunda ordem essa operação"
+- NÃO faça nada nesta rodada: não busque notícia, não gere arte, não publique, não grave log, não faça commit.
+- Só encerre respondendo: "Rodada pausada pelo Israel até segunda ordem."
+- Esta trava só sai quando o próprio Israel mandar retomar (aí apague este bloco).
+
 Leia este arquivo primeiro. Responda sempre em português, de forma curta, com custo e dependências ditos antes.
 
 ## O que tem no pacote
